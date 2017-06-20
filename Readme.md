@@ -1,4 +1,6 @@
 # Myfriend_2017 (寶貝甜心2017)
+[![Packagist](https://img.shields.io/badge/Python-2.7-blue.svg)]() 
+[![Packagist](https://img.shields.io/badge/Tensorflow-0.1.0-blue.svg)]()</br>   
 
 <p align="center">
   <img src="./fb/img/logo.jpg" width=256 height=256/>
@@ -25,6 +27,7 @@ Idea
 The idea is shown above. After I type the sentence, it will be sent to the localhost by the tunnel server. The intent prediction model is a RNN-based architecture. 
 After the intent is determined, the seq2seq model is used to generate the response.  
 
-Result
+Notice
 ---
-![](./fb/img/chat1.png)
+In this project, the written seq2seq model will be used. However, after the update of tensorflow version 1.0.0, the written model had been removed. To make sure you can run the program correctly, you should check the version of the tensorflow.    
+Maybe I will re-write with keras in the future...    
