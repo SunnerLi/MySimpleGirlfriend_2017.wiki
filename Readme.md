@@ -3,7 +3,7 @@
 [![Packagist](https://img.shields.io/badge/Tensorflow-0.1.0-blue.svg)]()</br>   
 
 <p align="center">
-  <img src="https://github.com/SunnerLi/MyGirlfriend_2017/blob/master/img/result.png" width=256 height=256/>
+  <img src="https://github.com/SunnerLi/MyGirlfriend_2017/blob/master/img/result.png"/>
 </p> 
 
 Abstract
