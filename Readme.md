@@ -16,11 +16,9 @@ The whole stickers are collected over the telegram platform.
 
 Idea
 ---
->    Sentence 
-> -> intent classification 
-> -> seq2seq model generate response 
-> -> split the responce by the '，' and send back to me
-> -> send corresponding stickers by intent index with specific probability
+<p align="center">
+  <img src="https://github.com/SunnerLi/MyGirlfriend_2017/blob/master/img/idea.jpg"/>
+</p> 
 
 <br/>
 
