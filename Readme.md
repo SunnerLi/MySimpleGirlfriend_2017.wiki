@@ -1,4 +1,4 @@
-# MySimpleGirlfriend_2017 (寶貝甜心2017)
+# MySimpleGirlfriend_2017
 [![Packagist](https://img.shields.io/badge/Python-2.7-blue.svg)]() 
 [![Packagist](https://img.shields.io/badge/Tensorflow-0.1.0-blue.svg)]()</br>   
 
