@@ -29,3 +29,7 @@ Notice
 ---
 In this project, the written seq2seq model will be used. However, after the update of tensorflow version 1.0.0, the written model had been removed. To make sure you can run the program correctly, you should check the version of the tensorflow.    
 Maybe I will re-write with keras in the future...    
+
+License
+---
+This project isn't open source.
